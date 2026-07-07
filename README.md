@@ -45,6 +45,8 @@
 
 ---
 
+<div align="center">
+
 ### 📫 Contato
 
 Você pode falar comigo pelo LinkedIn, pelo Instagram ou me mandar um e-mail. Fique à vontade para trocar uma ideia ou conhecer os projetos que tenho desenvolvido! =)
@@ -66,3 +68,5 @@ Você pode falar comigo pelo LinkedIn, pelo Instagram ou me mandar um e-mail. Fi
 <br><br>
 
 <sub>Construindo o futuro, um commit por vez.</sub>
+
+</div>

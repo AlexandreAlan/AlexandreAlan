@@ -39,6 +39,8 @@
 
 ---
 
+<div align="center">
+
 ### 📫 Contact Me
 
 Feel free to reach out via LinkedIn, Instagram, or email. I'm always open to discussing tech or showcasing the projects I've been working on! =)
@@ -60,3 +62,5 @@ Feel free to reach out via LinkedIn, Instagram, or email. I'm always open to dis
 <br><br>
 
 <sub>Building the future, one commit at a time.</sub>
+
+</div>

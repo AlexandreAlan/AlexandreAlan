@@ -35,32 +35,6 @@
 <img width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++"/> &nbsp;&nbsp;&nbsp;
 <img width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" title="PHP"/>
 
----
-
-<div align="center">
-
-### 📌 Featured Projects
-
-| | |
-|---|---|
-| [![script-windows-desempenho](https://github-readme-stats.vercel.app/api/pin/?username=AlexandreAlan&repo=script-windows-desempenho&bg_color=0d0d0d&title_color=c9a84c&text_color=e5e5e5&icon_color=c9a84c&border_color=c9a84c&hide_border=false)](https://github.com/AlexandreAlan/script-windows-desempenho) | [![ssh-mobile](https://github-readme-stats.vercel.app/api/pin/?username=AlexandreAlan&repo=ssh-mobile&bg_color=0d0d0d&title_color=c9a84c&text_color=e5e5e5&icon_color=c9a84c&border_color=c9a84c&hide_border=false)](https://github.com/AlexandreAlan/ssh-mobile) |
-| [![LiteDock](https://github-readme-stats.vercel.app/api/pin/?username=AlexandreAlan&repo=LiteDock&bg_color=0d0d0d&title_color=c9a84c&text_color=e5e5e5&icon_color=c9a84c&border_color=c9a84c&hide_border=false)](https://github.com/AlexandreAlan/LiteDock) | [![devnat](https://github-readme-stats.vercel.app/api/pin/?username=AlexandreAlan&repo=devnat&bg_color=0d0d0d&title_color=c9a84c&text_color=e5e5e5&icon_color=c9a84c&border_color=c9a84c&hide_border=false)](https://github.com/AlexandreAlan/devnat) |
-| [![vps-pilot](https://github-readme-stats.vercel.app/api/pin/?username=AlexandreAlan&repo=vps-pilot&bg_color=0d0d0d&title_color=c9a84c&text_color=e5e5e5&icon_color=c9a84c&border_color=c9a84c&hide_border=false)](https://github.com/AlexandreAlan/vps-pilot) | [![ERP-PADARIA](https://github-readme-stats.vercel.app/api/pin/?username=AlexandreAlan&repo=ERP-PADARIA&bg_color=0d0d0d&title_color=c9a84c&text_color=e5e5e5&icon_color=c9a84c&border_color=c9a84c&hide_border=false)](https://github.com/AlexandreAlan/ERP-PADARIA) |
-| [![PitStop-BR](https://github-readme-stats.vercel.app/api/pin/?username=AlexandreAlan&repo=PitStop-BR&bg_color=0d0d0d&title_color=c9a84c&text_color=e5e5e5&icon_color=c9a84c&border_color=c9a84c&hide_border=false)](https://github.com/AlexandreAlan/PitStop-BR) | [![pfSense-Blacklists](https://github-readme-stats.vercel.app/api/pin/?username=AlexandreAlan&repo=pfSense-Blacklists&bg_color=0d0d0d&title_color=c9a84c&text_color=e5e5e5&icon_color=c9a84c&border_color=c9a84c&hide_border=false)](https://github.com/AlexandreAlan/pfSense-Blacklists) |
-
-<sub>⭐ If any of these projects helped you, a star is the simplest way to give back.</sub>
-
-</div>
-
----
-
-<div align="center">
-
-### 📊 GitHub Stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=AlexandreAlan&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=c9a84c&icon_color=c9a84c&text_color=e5e5e5&count_private=true" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexandreAlan&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=c9a84c&text_color=e5e5e5" width="42%"/>
-
 </div>
 
 ---
@@ -86,5 +60,3 @@ Feel free to reach out via LinkedIn, Instagram, or email. I'm always open to dis
 <br><br>
 
 <sub>Building the future, one commit at a time.</sub>
-
-</div>

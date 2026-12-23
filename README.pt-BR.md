@@ -21,7 +21,8 @@
 
 | Projeto | Stack | O que faz |
 |---|---|---|
-| **[pfsense-mcp](https://github.com/AlexandreAlan/pfsense-mcp)** | `Python` · `MCP SDK v2` · `OpenSSH` | Servidor MCP somente-leitura para diagnóstico e auditoria de pfSense via SSH — zero pacotes extras no firewall, 25 tools, 5 camadas de segurança e redação automática de segredos do `config.xml`. |
+| **[pfsense-mcp](https://github.com/AlexandreAlan/pfsense-mcp)** | `Python` · `MCP SDK v2` · `OpenSSH` | Servidor MCP somente-leitura para diagnóstico e auditoria de pfSense via SSH — zero pacotes extras no firewall, 28 tools, 5 camadas de segurança e redação em 2 camadas (`uvx pfsense-ssh-mcp`). |
+| **[homelab-tv](https://github.com/AlexandreAlan/homelab-tv)** | `Java` · `Android TV` · `Grafana` · `PWA` | Reviva uma Android TV antiga (~940 MB RAM) em um launcher rápido sem anúncios + painel NOC Grafana/Zabbix em tela cheia + despertador nativo + controle PWA pelo celular. |
 | **[devnat](https://github.com/AlexandreAlan/devnat)** | `Go` · `smux` · `TLS-ALPN-01` | Túnel reverso self-hosted em binário único na porta `:443` com HTTPS automático via Let's Encrypt e inspetor local de requisições (`:4040`). |
 | **[LiteDock](https://github.com/AlexandreAlan/LiteDock)** | `TypeScript` · `Fastify` · `React` · `Docker` | Painel PaaS Docker self-hosted com deploy via Git/Nixpacks, blue-green zero-downtime, HTTPS automático via Traefik, segredos AES-256-GCM e Docker Socket Proxy. |
 | **[ssh-mobile](https://github.com/AlexandreAlan/ssh-mobile)** | `Node.js` · `xterm.js` · `PWA` · `Android` | Cliente SSH mobile self-hosted com sessões persistentes no servidor (sobrevive a bloqueio de tela e queda de 4G) e cofre cifrado AES-256-GCM. |
